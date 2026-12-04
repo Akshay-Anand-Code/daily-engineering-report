@@ -1,0 +1,9 @@
+# personal data created when it runs: never commit
+config.env
+concepts.json
+work/
+logs/
+.run.lock/
+__pycache__/
+*.pdf
+.DS_Store
